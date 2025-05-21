@@ -1,4 +1,3 @@
-Great! Here’s the **updated sponsorship section** for your GitHub **README.md**, with your repository serving as the main hub instead of a website:
 
 ---
 
